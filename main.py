@@ -1,6 +1,6 @@
 from pyscript import document
 
-# Avengers membership list (civilian names).
+
 club_members = {
     "tony stark", "steve rogers", "thor odinson", "bruce banner",
     "natasha romanoff", "clint barton", "peter parker", "wanda maximoff",
@@ -10,7 +10,7 @@ club_members = {
 
 
 def candidate_checker(e):
-    # Get the first and last name entered on the homepage.
+    
     f_name = document.getElementById("first_name").value.strip()
     l_name = document.getElementById("last_name").value.strip()
     result = document.getElementById("result")
@@ -32,7 +32,7 @@ def candidate_checker(e):
         )
 
 
-# Non-metal elements: symbol -> (element name, atomic number, atomic mass).
+
 non_metals = {
     "H": ("Hydrogen", 1, "1.008"),
     "He": ("Helium", 2, "4.0026"),
@@ -55,7 +55,7 @@ non_metals = {
 
 
 def element_checker(e):
-    # Look up the non-metal using the symbol entered by the user.
+    
     element_symbol = document.getElementById("element_name").value.strip().title()
     result_box = document.getElementById("result")
     result = non_metals.get(element_symbol)
@@ -73,7 +73,7 @@ def element_checker(e):
         '''
 
 
-# Drill 2: Avengers roster with civilian names and superhero identities.
+
 avengers_roster = [
     ("Tony Stark", "Iron Man"),
     ("Steve Rogers", "Captain America"),
@@ -95,7 +95,7 @@ avengers_roster = [
 
 
 def show_members():
-    # Build a card for every name in the current roster.
+    
     member_list = document.getElementById("member-list")
     cards = []
     for name, hero_name in avengers_roster:
@@ -107,7 +107,7 @@ def show_members():
 
 
 def result_checker(e):
-    # Add a new member from the two form fields.
+    
     first_name = document.getElementById("first_name").value.strip()
     last_name = document.getElementById("last_name").value.strip()
     output = document.getElementById("output")
@@ -130,5 +130,4 @@ def result_checker(e):
     show_members()
 
 
-# Display the starting roster when PyScript loads the page.
 show_members()
